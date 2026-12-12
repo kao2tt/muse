@@ -1,0 +1,5 @@
+name: 5iai_mle_workflow
+title: Machine Learning Engineering Workflow
+description: Production machine-learning engineering workflow for data contracts, reproducible training, model evaluation, deployment, monitoring, and rollback. Use when building, reviewing, or hardening ML systems beyond one-off notebooks.
+category: 5iai
+include_in_prompt: false

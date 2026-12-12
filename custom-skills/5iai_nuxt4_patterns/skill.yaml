@@ -1,0 +1,5 @@
+name: 5iai_nuxt4_patterns
+title: Nuxt 4 Patterns
+description: Nuxt 4 app patterns for hydration safety, performance, route rules, lazy loading, and SSR-safe data fetching with useFetch and useAsyncData. Use when building or reviewing a Nuxt 4 app, or debugging hydration mismatches and SSR-safe data fetching.
+category: 5iai
+include_in_prompt: false

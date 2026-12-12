@@ -1,0 +1,5 @@
+name: 5iai_security_bounty_hunter
+title: Security Bounty Hunter
+description: Hunt for exploitable, bounty-worthy security issues in repositories. Focuses on remotely reachable vulnerabilities that qualify for real reports instead of noisy local-only findings. Use when hunting reportable, remotely reachable vulnerabilities in a repository.
+category: 5iai
+include_in_prompt: false

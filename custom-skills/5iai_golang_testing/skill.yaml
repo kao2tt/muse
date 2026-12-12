@@ -1,0 +1,5 @@
+name: 5iai_golang_testing
+title: Go Testing Patterns
+description: Go testing patterns including table-driven tests, subtests, benchmarks, fuzzing, and test coverage. Follows TDD methodology with idiomatic Go practices. Use when writing Go tests — table-driven cases, subtests, benchmarks, fuzzing, or coverage.
+category: 5iai
+include_in_prompt: false

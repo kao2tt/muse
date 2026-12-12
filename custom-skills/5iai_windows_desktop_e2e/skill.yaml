@@ -1,0 +1,5 @@
+name: 5iai_windows_desktop_e2e
+title: Windows Desktop E2E Testing
+description: E2E testing for Windows native desktop apps (WPF, WinForms, Win32/MFC, Qt) using pywinauto and Windows UI Automation. Use when writing E2E tests for a Windows native desktop app with pywinauto or UI Automation.
+category: 5iai
+include_in_prompt: false

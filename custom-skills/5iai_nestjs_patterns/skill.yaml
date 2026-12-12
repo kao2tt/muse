@@ -1,0 +1,5 @@
+name: 5iai_nestjs_patterns
+title: NestJS Development Patterns
+description: NestJS architecture patterns for modules, controllers, providers, DTO validation, guards, interceptors, config, and production-grade TypeScript backends. Use when building or reviewing a NestJS backend — modules, providers, DTO validation, guards, or interceptors.
+category: 5iai
+include_in_prompt: false

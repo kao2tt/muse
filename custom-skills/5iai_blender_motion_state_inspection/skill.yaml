@@ -1,0 +1,5 @@
+name: 5iai_blender_motion_state_inspection
+title: Blender Motion State Inspection
+description: Inspects Blender characters, rigs, poses, animation retargeting, ground contact, facing direction, or model-vs-motion alignment where screenshots alone are not enough. Use when inspecting Blender character animation, rigs, or retargeting quality beyond what screenshots alone can show.
+category: 5iai
+include_in_prompt: false

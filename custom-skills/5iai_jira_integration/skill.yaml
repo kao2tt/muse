@@ -1,0 +1,5 @@
+name: 5iai_jira_integration
+title: Jira Integration Skill
+description: Retrieves Jira tickets, analyzes requirements, updates ticket status, adds comments, or transitions issues via MCP or direct REST API patterns. Use when retrieving, analyzing, updating, commenting on, or transitioning Jira tickets.
+category: 5iai
+include_in_prompt: false

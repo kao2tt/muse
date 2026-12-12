@@ -1,0 +1,5 @@
+name: 5iai_kotlin_testing
+title: Kotlin Testing Patterns
+description: Kotlin testing patterns with Kotest, MockK, coroutine testing, property-based testing, and Kover coverage. Follows TDD methodology with idiomatic Kotlin practices. Use when writing Kotlin tests with Kotest or MockK, or testing coroutines and checking coverage.
+category: 5iai
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: 5iai_bengali_nlp
+title: Bengali (Bangla) NLP Patterns
+description: Bengali (Bangla) text processing patterns including Unicode normalization, script detection, tokenization, conjunct handling, and Bangla-specific NLP best practices for AI applications.
+category: 5iai
+include_in_prompt: false

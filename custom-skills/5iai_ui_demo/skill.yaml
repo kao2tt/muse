@@ -1,0 +1,5 @@
+name: 5iai_ui_demo
+title: UI Demo Video Recorder
+description: Record polished UI demo videos using Playwright. Use when the user asks to create a demo, walkthrough, screen recording, or tutorial video of a web application. Produces WebM videos with visible cursor, natural pacing, and professional feel.
+category: 5iai
+include_in_prompt: false

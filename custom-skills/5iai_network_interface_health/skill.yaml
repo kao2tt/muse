@@ -1,0 +1,5 @@
+name: 5iai_network_interface_health
+title: Network Interface Health
+description: Diagnose interface errors, drops, CRCs, duplex mismatches, flapping, speed negotiation issues, and counter trends on routers, switches, and Linux hosts. Use when an interface shows errors, drops, CRCs, flapping, or a duplex or speed mismatch.
+category: 5iai
+include_in_prompt: false

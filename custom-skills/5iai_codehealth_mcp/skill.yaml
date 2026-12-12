@@ -1,0 +1,5 @@
+name: 5iai_codehealth_mcp
+title: Code Health MCP (CodeScene)
+description: Real-time structural Code Health via CodeScene MCP — review before edits, verify score deltas after changes, gate commits and PRs. Use when reviewing code quality, refactoring, checking if AI changes degraded a file, or before commit/PR.
+category: 5iai
+include_in_prompt: false

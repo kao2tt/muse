@@ -1,0 +1,5 @@
+name: 5iai_django_security
+title: Django Security Best Practices
+description: Django security best practices, authentication, authorization, CSRF protection, SQL injection prevention, XSS prevention, and secure deployment configurations. Use when reviewing Django authentication, authorization, input handling, or deployment settings.
+category: 5iai
+include_in_prompt: false

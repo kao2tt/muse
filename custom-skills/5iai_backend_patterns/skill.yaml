@@ -1,0 +1,5 @@
+name: 5iai_backend_patterns
+title: Backend Development Patterns
+description: Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API routes. Use when building or reviewing Node.js, Express, or Next.js API routes and their data access.
+category: 5iai
+include_in_prompt: false

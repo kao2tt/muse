@@ -1,0 +1,5 @@
+name: 5iai_scientific_thinking_literature_review
+title: Literature Review
+description: Systematic literature-review workflow for academic, biomedical, technical, and scientific topics, including search planning, source screening, synthesis, citation checks, and evidence logging. Use when the task is to find, screen, synthesize, and cite a body of academic or technical literature.
+category: 5iai
+include_in_prompt: false

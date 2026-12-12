@@ -1,0 +1,5 @@
+name: 5iai_dmux_workflows
+title: dmux Workflows
+description: Multi-agent orchestration using dmux (tmux pane manager for AI agents). Patterns for parallel agent workflows across Claude Code, Codex, OpenCode, and other harnesses. Use when running multiple agent sessions in parallel or coordinating multi-agent development workflows.
+category: 5iai
+include_in_prompt: false

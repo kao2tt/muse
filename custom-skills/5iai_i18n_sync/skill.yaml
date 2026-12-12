@@ -1,0 +1,5 @@
+name: 5iai_i18n_sync
+title: i18n Sync
+description: Translate and synchronize application JSON locale files using source-key usage, project terminology, and focused validation. Use when adding keys or languages, updating source copy, or reviewing missing and stale translations.
+category: 5iai
+include_in_prompt: false

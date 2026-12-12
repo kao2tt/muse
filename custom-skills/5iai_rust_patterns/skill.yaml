@@ -1,0 +1,5 @@
+name: 5iai_rust_patterns
+title: Rust Development Patterns
+description: Idiomatic Rust patterns, ownership, error handling, traits, concurrency, and best practices for building safe, performant applications. Use when writing or reviewing Rust code and ownership, error handling, traits, or concurrency is in question.
+category: 5iai
+include_in_prompt: false

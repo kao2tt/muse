@@ -1,0 +1,5 @@
+name: 5iai_homelab_wireguard_vpn
+title: Homelab WireGuard VPN
+description: WireGuard VPN server setup, peer configuration, key generation, split tunneling vs full tunnel routing, and remote access to a home network from mobile and laptop clients. Use when setting up WireGuard for remote access to a home network, or deciding between split and full tunnel routing.
+category: 5iai
+include_in_prompt: false

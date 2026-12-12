@@ -1,0 +1,5 @@
+name: 5iai_django_celery
+title: Django + Celery Async Task Patterns
+description: Django + Celery async task patterns — configuration, task design, beat scheduling, retries, canvas workflows, monitoring, and testing. Use when adding background jobs, scheduled tasks, or async processing to a Django app.
+category: 5iai
+include_in_prompt: false

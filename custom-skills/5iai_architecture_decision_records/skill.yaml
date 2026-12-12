@@ -1,0 +1,5 @@
+name: 5iai_architecture_decision_records
+title: Architecture Decision Records
+description: Capture architectural decisions as numbered ADR markdown files in docs/adr/ with context, alternatives considered, consequences, and an index README. Use when the user says 'record this decision' or 'ADR this', chooses between frameworks or databases, discusses trade-offs, or asks why the codebase is shaped this way.
+category: 5iai
+include_in_prompt: false

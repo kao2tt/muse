@@ -1,0 +1,5 @@
+name: 5iai_clickhouse_io
+title: ClickHouse Analytics Patterns
+description: ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads. Use when writing ClickHouse schemas or queries, or when an analytical query is too slow.
+category: 5iai
+include_in_prompt: false

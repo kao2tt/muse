@@ -1,0 +1,5 @@
+name: 5iai_laravel_security
+title: Laravel Security Best Practices
+description: Laravel security best practices — authentication, authorization, Eloquent safety, CSRF, XSS prevention, API security, and secure deployment configurations. Use when reviewing Laravel auth, Eloquent safety, CSRF, XSS, API security, or deployment configuration.
+category: 5iai
+include_in_prompt: false

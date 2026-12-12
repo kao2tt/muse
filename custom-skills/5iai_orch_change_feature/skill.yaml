@@ -1,0 +1,5 @@
+name: 5iai_orch_change_feature
+title: orch-change-feature
+description: Orchestrate altering an existing, working feature to new desired behavior — update its tests to the new spec, change the implementation to match, review, and gated commit. Use when behavior is not broken but should be different.
+category: 5iai
+include_in_prompt: false

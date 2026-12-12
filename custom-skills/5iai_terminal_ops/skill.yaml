@@ -1,0 +1,5 @@
+name: 5iai_terminal_ops
+title: Terminal Ops
+description: Evidence-first repo execution workflow for ECC. Use when the user wants a command run, a repo checked, a CI failure debugged, or a narrow fix pushed with exact proof of what was executed and verified.
+category: 5iai
+include_in_prompt: false

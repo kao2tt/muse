@@ -1,0 +1,5 @@
+name: 5iai_agent_runtime_gateway_smoke_test
+title: Agent Runtime Gateway Smoke Test
+description: 'Verify a local agent API, temporary gateway tunnel, and remote sandbox callback with a tool-free task, then restore the original app connection. Use when smoke-testing an agent runtime end to end: local API, temporary gateway tunnel, and remote sandbox callback, before relying on the connection.'
+category: 5iai
+include_in_prompt: false

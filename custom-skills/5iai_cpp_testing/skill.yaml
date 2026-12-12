@@ -1,0 +1,5 @@
+name: 5iai_cpp_testing
+title: C++ Testing (Agent Skill)
+description: Use only when writing/updating/fixing C++ tests, configuring GoogleTest/CTest, diagnosing failing or flaky tests, or adding coverage/sanitizers.
+category: 5iai
+include_in_prompt: false

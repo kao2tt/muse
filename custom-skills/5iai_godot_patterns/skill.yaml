@@ -1,0 +1,5 @@
+name: 5iai_godot_patterns
+title: Godot 4 GDScript Patterns
+description: Idiomatic Godot 4 GDScript patterns - static typing, scene and node design, signals, resources, autoloads, input, and lifecycle safety. Use when writing or reviewing GDScript, designing scenes, or deciding where game state should live.
+category: 5iai
+include_in_prompt: false

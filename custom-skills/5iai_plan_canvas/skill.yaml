@@ -1,0 +1,5 @@
+name: 5iai_plan_canvas
+title: Plan Canvas
+description: Open plans and HTML artifacts in a local browser canvas where the human annotates elements, chats, and approves or requests changes without leaving the page. Use when presenting a plan for review, or when feedback like "move this, change that" is easier pointed at than typed.
+category: 5iai
+include_in_prompt: false

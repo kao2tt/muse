@@ -1,0 +1,5 @@
+name: 5iai_continuous_agent_loop
+title: Continuous Agent Loop
+description: Patterns for continuous autonomous agent loops with quality gates, evals, and recovery controls. Use when running an agent loop that must self-check, gate on evals, and recover from failures.
+category: 5iai
+include_in_prompt: false

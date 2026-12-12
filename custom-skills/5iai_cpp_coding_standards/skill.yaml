@@ -1,0 +1,5 @@
+name: 5iai_cpp_coding_standards
+title: C++ Coding Standards (C++ Core Guidelines)
+description: C++ coding standards based on the C++ Core Guidelines (isocpp.github.io). Use when writing, reviewing, or refactoring C++ code to enforce modern, safe, and idiomatic practices.
+category: 5iai
+include_in_prompt: false

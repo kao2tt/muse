@@ -1,0 +1,5 @@
+name: 5iai_accessibility
+title: Accessibility (WCAG 2.2)
+description: Design, implement, and audit accessible UI to WCAG 2.2 Level AA across Web, iOS, and Android — semantic ARIA roles and labels, accessibility traits and hints, focus management, contrast, target size, and screen-reader support. Use when building or auditing UI for accessibility compliance, keyboard navigation, or screen-reader support.
+category: 5iai
+include_in_prompt: false

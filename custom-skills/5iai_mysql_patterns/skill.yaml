@@ -1,0 +1,5 @@
+name: 5iai_mysql_patterns
+title: MySQL Patterns
+description: MySQL and MariaDB schema, query, indexing, transaction, replication, and connection-pool patterns for production backends. Use when designing MySQL or MariaDB schemas and indexes, or when a query, transaction, or replica lags.
+category: 5iai
+include_in_prompt: false

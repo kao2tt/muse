@@ -1,0 +1,5 @@
+name: 5iai_canary_watch
+title: Canary Watch — Post-Deploy Monitoring
+description: Monitors and verifies deployed URLs after releases by checking HTTP endpoints, SSE streams, static assets, console errors, and performance regressions after deploys, merges, or dependency upgrades. Smoke, canary, and post-deploy verification. Use when verifying a deployment is healthy right after a release, merge, or dependency upgrade.
+category: 5iai
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: 5iai_agent_router
+title: Paradox Agent Router
+description: Index of 72 ECC specialist agents (go-reviewer, security-reviewer, and others) stored in ~/workspace/agents-library/. Use when the user names an agent or asks to run a specialist agent or parallel agents for review, audit, research, or build tasks.
+category: 5iai
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: 5iai_cost_aware_llm_pipeline
+title: Cost-Aware LLM Pipeline
+description: Cost optimization patterns for LLM API usage — model routing by task complexity, budget tracking, retry logic, and prompt caching. Use when LLM spend needs to come down, or when routing tasks across model tiers and budgets.
+category: 5iai
+include_in_prompt: false

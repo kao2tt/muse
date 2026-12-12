@@ -1,0 +1,342 @@
+# 5iai Skills 完整清單 — 共 333 個 custom skills
+
+> 本清單由 skill.yaml 自動產生。原工具包名稱前綴為 `paradox_`，本 repo 統一改名為 `5iai_`；內容歸屬與授權見 NOTICE.md。
+
+## 常駐（include_in_prompt: true）— 14
+
+- `5iai_agent_router` — Paradox Agent Router
+- `5iai_brand_voice` — Brand Voice
+- `5iai_codebase_memory` — Codebase Memory — Knowledge Graph Tools
+- `5iai_content_engine` — Content Engine
+- `5iai_fal_ai_media` — fal.ai Media Generation
+- `5iai_guard` — ECC Guard
+- `5iai_manim_video` — Manim Video
+- `5iai_remotion_video_creation` — Remotion Video Creation
+- `5iai_short_video_distribution` — Short Video Distribution
+- `5iai_shortform_motion_director` — Short-Form Motion Director
+- `5iai_typescript_patterns` — TypeScript Development Patterns
+- `5iai_verification_loop` — Verification Loop Skill
+- `5iai_video_editing` — Video Editing
+- `5iai_yt_viral_clipper` — YT Viral Clipper
+
+## 目錄型（任務對上才載入）— 319
+
+- `5iai_accessibility` — Accessibility (WCAG 2.2)
+- `5iai_agent_architecture_audit` — Agent Architecture Audit
+- `5iai_agent_eval` — Agent Eval Skill
+- `5iai_agent_harness_construction` — Agent Harness Construction
+- `5iai_agent_introspection_debugging` — Agent Introspection Debugging
+- `5iai_agent_payment_x402` — Agent Payment Execution (x402)
+- `5iai_agent_runtime_gateway_smoke_test` — Agent Runtime Gateway Smoke Test
+- `5iai_agent_security_hardening` — Agent Security Hardening
+- `5iai_agent_self_evaluation` — Agent Self-Evaluation
+- `5iai_agent_sort` — Agent Sort
+- `5iai_agentic_engineering` — Agentic Engineering
+- `5iai_agentic_os` — Agentic OS
+- `5iai_ai_first_engineering` — AI-First Engineering
+- `5iai_ai_regression_testing` — AI Regression Testing
+- `5iai_android_clean_architecture` — Android Clean Architecture
+- `5iai_angular_developer` — Angular Developer Guidelines
+- `5iai_api_connector_builder` — API Connector Builder
+- `5iai_api_design` — API Design Patterns
+- `5iai_architecture_decision_records` — Architecture Decision Records
+- `5iai_article_writing` — Article Writing
+- `5iai_automation_audit_ops` — Automation Audit Ops
+- `5iai_autonomous_agent_harness` — Autonomous Agent Harness
+- `5iai_autonomous_loops` — Autonomous Loops Skill
+- `5iai_backend_patterns` — Backend Development Patterns
+- `5iai_benchmark` — Benchmark — Performance Baseline & Regression Detection
+- `5iai_benchmark_methodology` — Benchmark Methodology
+- `5iai_benchmark_optimization_loop` — Benchmark Optimization Loop
+- `5iai_bengali_nlp` — Bengali (Bangla) NLP Patterns
+- `5iai_blender_motion_state_inspection` — Blender Motion State Inspection
+- `5iai_blueprint` — Blueprint — Construction Plan Generator
+- `5iai_brand_discovery` — Brand Discovery
+- `5iai_brownfield_retrospective` — Brownfield Retrospective
+- `5iai_browser_qa` — Browser QA — Automated Visual Testing & Interaction
+- `5iai_bun_runtime` — Bun Runtime
+- `5iai_canary_watch` — Canary Watch — Post-Deploy Monitoring
+- `5iai_carrier_relationship_management` — Carrier Relationship Management
+- `5iai_change_impact` — Change Impact Analysis
+- `5iai_cisco_ios_patterns` — Cisco IOS Patterns
+- `5iai_ck` — ck — Context Keeper
+- `5iai_click_path_audit` — /click-path-audit — Behavioural Flow Audit
+- `5iai_clickhouse_io` — ClickHouse Analytics Patterns
+- `5iai_code_tour` — Code Tour
+- `5iai_codebase_onboarding` — Codebase Onboarding
+- `5iai_codehealth_mcp` — Code Health MCP (CodeScene)
+- `5iai_coding_standards` — Coding Standards & Best Practices
+- `5iai_competitive_platform_analysis` — Competitive Platform Analysis
+- `5iai_competitive_report_structure` — Competitive Report Structure
+- `5iai_compose_multiplatform_patterns` — Compose Multiplatform Patterns
+- `5iai_config_gc` — Config GC — Garbage Collection for Claude Code Setups
+- `5iai_config_health` — Config Health
+- `5iai_configure` — Configure ECC
+- `5iai_connections_optimizer` — Connections Optimizer
+- `5iai_content_hash_cache_pattern` — Content-Hash File Cache Pattern
+- `5iai_context_and_decisions` — Domain Context and Decision Handoff
+- `5iai_context_budget` — Context Budget
+- `5iai_continuous_agent_loop` — Continuous Agent Loop
+- `5iai_continuous_learning` — Continuous Learning Skill - DEPRECATED
+- `5iai_continuous_learning_v2` — Continuous Learning v2.1 - Instinct
+- `5iai_contract_first` — Contract-First Collaboration
+- `5iai_contribution_review` — ECC Skill Contribution Review Packet
+- `5iai_conventional_commit_review` — Conventional Commit Review
+- `5iai_cost_aware_llm_pipeline` — Cost-Aware LLM Pipeline
+- `5iai_cost_tracking` — Cost Tracking
+- `5iai_council` — Council
+- `5iai_council_multi_model` — Council - External Review
+- `5iai_counterparty_channel_discipline` — Counterparty Channel Discipline
+- `5iai_cpp_coding_standards` — C++ Coding Standards (C++ Core Guidelines)
+- `5iai_cpp_testing` — C++ Testing (Agent Skill)
+- `5iai_crosspost` — Crosspost
+- `5iai_csharp_testing` — C# Testing Patterns
+- `5iai_customer_billing_ops` — Customer Billing Ops
+- `5iai_customs_trade_compliance` — Customs & Trade Compliance
+- `5iai_dart_flutter_patterns` — Dart/Flutter Patterns
+- `5iai_dashboard_builder` — Dashboard Builder
+- `5iai_data_scraper_agent` — Data Scraper Agent
+- `5iai_data_throughput_accelerator` — Data Throughput Accelerator
+- `5iai_database_migrations` — Database Migration Patterns
+- `5iai_deep_research` — Deep Research
+- `5iai_deepseek_harness_setup` — DeepSeek Harness Setup
+- `5iai_defi_amm_security` — DeFi AMM Security
+- `5iai_delivery_gate` — Delivery Gate — Mechanical Quality Gate for Claude Code
+- `5iai_deployment_patterns` — Deployment Patterns
+- `5iai_design_system` — Design System — Generate & Audit Visual Systems
+- `5iai_dev_team` — Dev Team
+- `5iai_devfleet` — Claude DevFleet Multi-Agent Orchestration
+- `5iai_django_celery` — Django + Celery Async Task Patterns
+- `5iai_django_patterns` — Django Development Patterns
+- `5iai_django_security` — Django Security Best Practices
+- `5iai_django_tdd` — Django Testing with TDD
+- `5iai_django_verification` — Django Verification Loop
+- `5iai_dmux_workflows` — dmux Workflows
+- `5iai_docker_patterns` — Docker Patterns
+- `5iai_docs_governance` — Documentation Governance Router
+- `5iai_documentation_lookup` — Documentation Lookup (Context7)
+- `5iai_dotnet_patterns` — .NET Development Patterns
+- `5iai_dynamic_workflow_mode` — Dynamic Workflow Mode
+- `5iai_e2e_testing` — E2E Testing Patterns
+- `5iai_email_ops` — Email Ops
+- `5iai_energy_procurement` — Energy Procurement
+- `5iai_enterprise_agent_ops` — Enterprise Agent Ops
+- `5iai_error_handling` — Error Handling Patterns
+- `5iai_esign_field_placement` — E-Signature Field Placement
+- `5iai_eval_harness` — Eval Harness Skill
+- `5iai_evm_token_decimals` — EVM Token Decimals
+- `5iai_exa_search` — Exa Search
+- `5iai_fastapi_patterns` — FastAPI Patterns
+- `5iai_finance_billing_ops` — Finance Billing Ops
+- `5iai_flox_environments` — Flox Environments
+- `5iai_flutter_dart_code_review` — Flutter/Dart Code Review Best Practices
+- `5iai_foundation_models_on_device` — FoundationModels: On-Device LLM (iOS 26)
+- `5iai_frontend_a11y` — Frontend Accessibility Patterns
+- `5iai_frontend_design_direction` — Frontend Design Direction
+- `5iai_frontend_patterns` — Frontend Development Patterns
+- `5iai_frontend_slides` — Frontend Slides
+- `5iai_fsharp_testing` — F# Testing Patterns
+- `5iai_gan_style_harness` — GAN-Style Harness Skill
+- `5iai_gateguard` — GateGuard — Fact-Forcing Pre-Action Gate
+- `5iai_generating_python_installer` — Generating Python Installer (Commercial-Grade)
+- `5iai_git_workflow` — Git Workflow Patterns
+- `5iai_github_ops` — GitHub Operations
+- `5iai_godot_patterns` — Godot 4 GDScript Patterns
+- `5iai_godot_testing` — Godot 4 Testing
+- `5iai_golang_patterns` — Go Development Patterns
+- `5iai_golang_testing` — Go Testing Patterns
+- `5iai_google_workspace_ops` — Google Workspace Ops
+- `5iai_growth_log` — Growth Log Skill
+- `5iai_guide` — ECC Guide
+- `5iai_healthcare_cdss_patterns` — Healthcare CDSS Development Patterns
+- `5iai_healthcare_emr_patterns` — Healthcare EMR Development Patterns
+- `5iai_healthcare_eval_harness` — Healthcare Eval Harness — Patient Safety Verification
+- `5iai_healthcare_phi_compliance` — Healthcare PHI/PII Compliance Patterns
+- `5iai_hermes_imports` — Hermes Imports
+- `5iai_hexagonal_architecture` — Hexagonal Architecture
+- `5iai_hipaa_compliance` — HIPAA Compliance
+- `5iai_homelab_network_readiness` — Homelab Network Readiness
+- `5iai_homelab_network_setup` — Homelab Network Setup
+- `5iai_homelab_pihole_dns` — Homelab Pi-hole DNS
+- `5iai_homelab_vlan_segmentation` — Homelab VLAN Segmentation
+- `5iai_homelab_wireguard_vpn` — Homelab WireGuard VPN
+- `5iai_hookify_rules` — Writing Hookify Rules
+- `5iai_i18n_sync` — i18n Sync
+- `5iai_inherit_legacy_style` — Inherit Legacy Style
+- `5iai_intent_driven_development` — Intent-Driven Development
+- `5iai_inventory_demand_planning` — Inventory Demand Planning
+- `5iai_investor_materials` — Investor Materials
+- `5iai_investor_outreach` — Investor Outreach
+- `5iai_ios_icon_gen` — iOS Icon Generator
+- `5iai_issue_review` — Issue Review
+- `5iai_iterative_retrieval` — Iterative Retrieval Pattern
+- `5iai_ito_baskets` — Itô Baskets
+- `5iai_ito_compute` — Itô Compute
+- `5iai_ito_inference` — Itô Inference
+- `5iai_ito_training` — Itô Training
+- `5iai_java_coding_standards` — Java Coding Standards
+- `5iai_jira_integration` — Jira Integration Skill
+- `5iai_jpa_patterns` — JPA/Hibernate Patterns
+- `5iai_knowledge_ops` — Knowledge Operations
+- `5iai_kotlin_coroutines_flows` — Kotlin Coroutines & Flows
+- `5iai_kotlin_exposed_patterns` — Kotlin Exposed Patterns
+- `5iai_kotlin_ktor_patterns` — Ktor Server Patterns
+- `5iai_kotlin_patterns` — Kotlin Development Patterns
+- `5iai_kotlin_testing` — Kotlin Testing Patterns
+- `5iai_kubernetes_patterns` — Kubernetes Patterns
+- `5iai_laravel_patterns` — Laravel Development Patterns
+- `5iai_laravel_plugin_discovery` — Laravel Plugin Discovery
+- `5iai_laravel_security` — Laravel Security Best Practices
+- `5iai_laravel_tdd` — Laravel Testing with TDD
+- `5iai_laravel_verification` — Laravel Verification Loop
+- `5iai_latency_critical_systems` — Latency Critical Systems
+- `5iai_lead_intelligence` — Lead Intelligence
+- `5iai_leanrea` — LeanREA: Lightweight CLI Reverse Engineering
+- `5iai_liquid_glass_design` — Liquid Glass Design System (iOS 26)
+- `5iai_living_docs_governance` — Living Docs Governance
+- `5iai_llm_trading_agent_security` — LLM Trading Agent Security
+- `5iai_logistics_exception_management` — Logistics Exception Management
+- `5iai_loop_design_check` — Loop Design + Review
+- `5iai_mailtrap_email_integration` — Mailtrap Email Integration
+- `5iai_make_interfaces_feel_better` — Make Interfaces Feel Better
+- `5iai_market_research` — Market Research
+- `5iai_marketing_campaign` — Marketing Campaign
+- `5iai_master_agreement_generator` — Master Agreement Generator
+- `5iai_mcp_dependency_review` — MCP Dependency Review
+- `5iai_mcp_server_patterns` — MCP Server Patterns
+- `5iai_messages_ops` — Messages Ops
+- `5iai_ml_adoption_playbook` — ML Adoption Playbook
+- `5iai_mle_workflow` — Machine Learning Engineering Workflow
+- `5iai_module_governance` — Module Governance
+- `5iai_module_regression` — Module Regression Ledger
+- `5iai_motion_advanced` — Motion Advanced
+- `5iai_motion_foundations` — Motion Foundations
+- `5iai_motion_patterns` — Motion Patterns
+- `5iai_mybatis_patterns` — MyBatis Patterns
+- `5iai_mysql_patterns` — MySQL Patterns
+- `5iai_nanoclaw_repl` — NanoClaw REPL
+- `5iai_nasiko_control_plane` — Nasiko CLI Lifecycle Bridge
+- `5iai_nestjs_patterns` — NestJS Development Patterns
+- `5iai_netmiko_ssh_automation` — Netmiko SSH Automation
+- `5iai_network_bgp_diagnostics` — Network BGP Diagnostics
+- `5iai_network_config_validation` — Network Config Validation
+- `5iai_network_interface_health` — Network Interface Health
+- `5iai_nextjs_turbopack` — Next.js and Turbopack
+- `5iai_nodejs_keccak256` — Node.js Keccak-256
+- `5iai_nutrient_document_processing` — Nutrient Document Processing
+- `5iai_nuxt4_patterns` — Nuxt 4 Patterns
+- `5iai_openclaw_persona_forge` — 龙虾灵魂锻造炉
+- `5iai_opensource_pipeline` — Open-Source Pipeline Skill
+- `5iai_operator_approval_loop` — Operator Approval Loop
+- `5iai_orch_add_feature` — orch-add-feature
+- `5iai_orch_build_mvp` — orch-build-mvp
+- `5iai_orch_change_feature` — orch-change-feature
+- `5iai_orch_fix_defect` — orch-fix-defect
+- `5iai_orch_pipeline` — Orchestrator Pipeline (shared engine)
+- `5iai_orch_refine_code` — orch-refine-code
+- `5iai_osint_investigation` — OSINT Investigation
+- `5iai_parallel_execution_optimizer` — Parallel Execution Optimizer
+- `5iai_perl_patterns` — Modern Perl Development Patterns
+- `5iai_perl_security` — Perl Security Patterns
+- `5iai_perl_testing` — Perl Testing Patterns
+- `5iai_plan_canvas` — Plan Canvas
+- `5iai_plan_orchestrate` — Plan Orchestrate
+- `5iai_plankton_code_quality` — Plankton Code Quality Skill
+- `5iai_platform_factory` — Platform Factory
+- `5iai_postgres_patterns` — PostgreSQL Patterns
+- `5iai_prediction_market_oracle_research` — Prediction Market Oracle Research
+- `5iai_prediction_market_risk_review` — Prediction Market Risk Review
+- `5iai_prisma_patterns` — Prisma Patterns
+- `5iai_product_capability` — Product Capability
+- `5iai_product_lens` — Product Lens — Think Before You Build
+- `5iai_production_audit` — Production Audit
+- `5iai_production_scheduling` — Production Scheduling
+- `5iai_project_flow_ops` — Project Flow Ops
+- `5iai_prompt_caching_strategy` — Prompt Caching Strategy
+- `5iai_prompt_optimizer` — Prompt Optimizer
+- `5iai_python_patterns` — Python Development Patterns
+- `5iai_python_testing` — Python Testing Patterns
+- `5iai_pytorch_patterns` — PyTorch Development Patterns
+- `5iai_quality_nonconformance` — Quality & Non-Conformance Management
+- `5iai_quarkus_patterns` — Quarkus Development Patterns
+- `5iai_quarkus_security` — Quarkus Security Review
+- `5iai_quarkus_tdd` — Quarkus TDD Workflow
+- `5iai_quarkus_verification` — Quarkus Verification Loop
+- `5iai_rails_patterns` — Rails Patterns
+- `5iai_rails_security` — Rails Security
+- `5iai_ralphinho_rfc_pipeline` — Ralphinho RFC Pipeline
+- `5iai_react_native_patterns` — React Native / Expo Patterns
+- `5iai_react_patterns` — React Patterns
+- `5iai_react_performance` — React Performance
+- `5iai_react_testing` — React Testing
+- `5iai_recipes` — ECC Recipes
+- `5iai_recsys_pipeline_architect` — recsys-pipeline-architect
+- `5iai_recursive_decision_ledger` — Recursive Decision Ledger
+- `5iai_redis_patterns` — Redis Patterns
+- `5iai_regex_vs_llm_structured_text` — Regex vs LLM for Structured Text Parsing
+- `5iai_repo_scan` — repo-scan
+- `5iai_research_ops` — Research Ops
+- `5iai_returns_reverse_logistics` — Returns & Reverse Logistics
+- `5iai_roundhouse_x402` — Roundhouse — x402 discovery, identity, and settlement index
+- `5iai_rules_distill` — Rules Distill
+- `5iai_rust_patterns` — Rust Development Patterns
+- `5iai_rust_testing` — Rust Testing Patterns
+- `5iai_safety_guard` — Safety Guard — Prevent Destructive Operations
+- `5iai_santa_method` — Santa Method
+- `5iai_scientific_db_openalex_database` — OpenAlex Database
+- `5iai_scientific_db_pubmed_database` — PubMed Database
+- `5iai_scientific_db_uspto_database` — USPTO Database
+- `5iai_scientific_pkg_gget` — gget
+- `5iai_scientific_thinking_literature_review` — Literature Review
+- `5iai_scientific_thinking_scholar_evaluation` — Scholar Evaluation
+- `5iai_search_first` — /search-first — Research Before You Code
+- `5iai_security_bounty_hunter` — Security Bounty Hunter
+- `5iai_security_review` — Security Review Skill
+- `5iai_security_scan` — Security Scan Skill
+- `5iai_seo` — SEO
+- `5iai_skill_comply` — skill-comply: Automated Compliance Measurement
+- `5iai_skill_host_compat` — Skill Host Compatibility
+- `5iai_skill_scout` — Skill Scout
+- `5iai_skill_stocktake` — skill-stocktake
+- `5iai_social_graph_ranker` — Social Graph Ranker
+- `5iai_social_publisher` — Social Publisher (SocialClaw)
+- `5iai_springboot_patterns` — Spring Boot Development Patterns
+- `5iai_springboot_security` — Spring Boot Security Review
+- `5iai_springboot_tdd` — Spring Boot TDD Workflow
+- `5iai_springboot_verification` — Spring Boot Verification Loop
+- `5iai_story_lifecycle` — Story Lifecycle
+- `5iai_strategic_compact` — Strategic Compact Skill
+- `5iai_swift_actor_persistence` — Swift Actors for Thread-Safe Persistence
+- `5iai_swift_concurrency_6_2` — Swift 6.2 Approachable Concurrency
+- `5iai_swift_protocol_di_testing` — Swift Protocol-Based Dependency Injection for Testing
+- `5iai_swiftui_patterns` — SwiftUI Patterns
+- `5iai_taste` — Taste
+- `5iai_taste_application` — Taste Application
+- `5iai_taste_distillation` — Taste Distillation
+- `5iai_tasteforge_video` — TasteForge Video
+- `5iai_tdd_workflow` — Test-Driven Development Workflow
+- `5iai_team_agent_orchestration` — Team Agent Orchestration
+- `5iai_team_builder` — Team Builder
+- `5iai_terminal_opener` — Terminal Opener
+- `5iai_terminal_ops` — Terminal Ops
+- `5iai_terraform_patterns` — Terraform Patterns
+- `5iai_test_collaboration` — Test Collaboration Governance
+- `5iai_tinystruct_patterns` — tinystruct Development Patterns
+- `5iai_token_budget_advisor` — Token Budget Advisor (TBA)
+- `5iai_token_card` — Token Card
+- `5iai_tools_cost_audit` — ECC Tools Cost Audit
+- `5iai_ui_canvas` — UI Canvas
+- `5iai_ui_demo` — UI Demo Video Recorder
+- `5iai_ui_to_vue` — UI To Vue
+- `5iai_uncloud` — Uncloud Cluster Management
+- `5iai_unified_memory` — Unified Memory
+- `5iai_unified_notifications_ops` — Unified Notifications Ops
+- `5iai_videodb` — VideoDB Skill
+- `5iai_visa_doc_translate` — Visa Doc Translate
+- `5iai_vite_patterns` — Vite Patterns
+- `5iai_vue_patterns` — Vue.js Patterns and Best Practices
+- `5iai_web_perimeter_owasp_2025_audit` — Web Perimeter Security Audit (OWASP Top 10:2025 Surface Leads)
+- `5iai_windows_desktop_e2e` — Windows Desktop E2E Testing
+- `5iai_workspace_surface_audit` — Workspace Surface Audit
+- `5iai_x_api` — X API
+- `5iai_yoruba_localization_testing` — Yoruba Localization Testing

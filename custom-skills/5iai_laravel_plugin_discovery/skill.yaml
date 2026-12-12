@@ -1,0 +1,5 @@
+name: 5iai_laravel_plugin_discovery
+title: Laravel Plugin Discovery
+description: Discover and evaluate Laravel packages via LaraPlugins.io MCP. Use when the user wants to find plugins, check package health, or assess Laravel/PHP compatibility.
+category: 5iai
+include_in_prompt: false

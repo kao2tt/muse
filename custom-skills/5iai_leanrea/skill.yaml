@@ -1,0 +1,5 @@
+name: 5iai_leanrea
+title: 'LeanREA: Lightweight CLI Reverse Engineering'
+description: Reverse engineers shipped software with bounded local CLI inspection. Covers PE headers, Electron archives, custom binary formats, SQLite databases, and JavaScript bundles while separating observed evidence from inference. Use when reverse engineering or inspecting shipped software, binaries, app bundles, or database files locally.
+category: 5iai
+include_in_prompt: false

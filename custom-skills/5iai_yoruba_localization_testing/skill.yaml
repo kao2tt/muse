@@ -1,0 +1,5 @@
+name: 5iai_yoruba_localization_testing
+title: Yoruba Localization Testing
+description: Test Yoruba (yo) and English bilingual interfaces for tone marks, underdots, Unicode normalization, translation fallback, and accessibility.
+category: 5iai
+include_in_prompt: false

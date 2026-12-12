@@ -1,0 +1,5 @@
+name: 5iai_laravel_verification
+title: Laravel Verification Loop
+description: 'Verification loop for Laravel projects: env checks, linting, static analysis, tests with coverage, security scans, and deployment readiness. Use when verifying a Laravel project before merge or deploy — lint, static analysis, tests, coverage, security.'
+category: 5iai
+include_in_prompt: false

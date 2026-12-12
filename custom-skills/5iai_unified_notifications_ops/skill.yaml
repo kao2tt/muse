@@ -1,0 +1,5 @@
+name: 5iai_unified_notifications_ops
+title: Unified Notifications Ops
+description: Operate notifications as one ECC-native workflow across GitHub, Linear, desktop alerts, hooks, and connected communication surfaces. Use when the real problem is alert routing, deduplication, escalation, or inbox collapse.
+category: 5iai
+include_in_prompt: false

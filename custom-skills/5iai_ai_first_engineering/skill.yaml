@@ -1,0 +1,5 @@
+name: 5iai_ai_first_engineering
+title: AI-First Engineering
+description: Engineering operating model for teams where AI agents generate a large share of implementation output. Use when setting team process, review gates, or ownership rules for a codebase largely written by agents.
+category: 5iai
+include_in_prompt: false

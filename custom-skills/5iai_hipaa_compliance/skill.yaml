@@ -1,0 +1,5 @@
+name: 5iai_hipaa_compliance
+title: HIPAA Compliance
+description: HIPAA-specific entrypoint for healthcare privacy and security work. Use when a task is explicitly framed around HIPAA, PHI handling, covered entities, BAAs, breach posture, or US healthcare compliance requirements.
+category: 5iai
+include_in_prompt: false

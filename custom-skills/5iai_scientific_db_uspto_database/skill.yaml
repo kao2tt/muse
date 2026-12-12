@@ -1,0 +1,5 @@
+name: 5iai_scientific_db_uspto_database
+title: USPTO Database
+description: USPTO patent and trademark data workflow for official record lookup, PatentSearch queries, TSDR checks, assignment data, and reproducible IP research logs. Use when a task needs official United States patent or trademark records from USPTO systems.
+category: 5iai
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: 5iai_guard
+title: ECC Guard
+description: 'Guard rules from the user''s ECC hooks, applied as mandatory steps for coding, file, and shell work: state facts before creating or editing files and before destructive commands, never bypass git hooks with --no-verify, never weaken linter or formatter configs, run dev servers in the background, lint before commit, summarize before push, remove leftover console.log, and format plus typecheck after JS/TS edits.'
+category: 5iai
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: 5iai_springboot_tdd
+title: Spring Boot TDD Workflow
+description: Test-driven development for Spring Boot using JUnit 5, Mockito, MockMvc, Testcontainers, and JaCoCo. Use when adding features, fixing bugs, or refactoring.
+category: 5iai
+include_in_prompt: false

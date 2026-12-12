@@ -1,0 +1,5 @@
+name: 5iai_dynamic_workflow_mode
+title: Dynamic Workflow Mode
+description: Design task-local harnesses, eval gates, and reusable skill extraction for Claude dynamic workflow mode and other adaptive agent harnesses. Use when building a task-local harness, adding eval gates, or extracting a reusable skill from ad-hoc work.
+category: 5iai
+include_in_prompt: false

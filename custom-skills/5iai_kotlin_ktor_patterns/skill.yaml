@@ -1,0 +1,5 @@
+name: 5iai_kotlin_ktor_patterns
+title: Ktor Server Patterns
+description: Ktor server patterns including routing DSL, plugins, authentication, Koin DI, kotlinx.serialization, WebSockets, and testApplication testing. Use when building a Ktor server — routing, plugins, auth, DI, serialization, or tests.
+category: 5iai
+include_in_prompt: false

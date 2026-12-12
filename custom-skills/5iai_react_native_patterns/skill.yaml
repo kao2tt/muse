@@ -1,0 +1,5 @@
+name: 5iai_react_native_patterns
+title: React Native / Expo Patterns
+description: React Native and Expo app patterns — Expo Router navigation, state separation (server/client/route/form), TanStack Query data fetching with Zod, performant lists, NativeWind/StyleSheet styling, native APIs, and secure storage. Use when building or editing React Native / Expo screens, components, navigation, or data layers.
+category: 5iai
+include_in_prompt: false

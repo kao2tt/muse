@@ -1,0 +1,5 @@
+name: 5iai_mcp_dependency_review
+title: MCP Dependency Review
+description: Statically review MCP configuration for mutable package references before approval or CI, without executing discovered MCP servers. Use when reviewing .mcp.json, Cursor, VS Code, Claude, Windsurf, or other repo-scoped MCP config.
+category: 5iai
+include_in_prompt: false
