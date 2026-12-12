@@ -1,0 +1,5 @@
+name: 5iai_realtime_research_stack
+title: Realtime Research Stack (Parallel MCP + Grok X Search)
+description: 'Realtime research stack combining Parallel MCP multi-page web search and fact-checking with Grok X search for live X (Twitter) discussion, producing source-linked comparison tables. Use for multi-source verification, price checks, PDF synthesis, or checking the latest reaction and sentiment on X.'
+category: 5iai
+include_in_prompt: false

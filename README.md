@@ -1,12 +1,12 @@
 # 5iai Skills for Muse
 
-![Skills](https://img.shields.io/badge/skills-333-blue)
+![Skills](https://img.shields.io/badge/skills-334-blue)
 ![Agents](https://img.shields.io/badge/agents-72-green)
 ![Resident](https://img.shields.io/badge/resident-14-orange)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 ![Platform](https://img.shields.io/badge/platform-Muse%20(Meta%20AI)-purple)
 
-**333 個 `5iai_*` skills＋72 個 specialist agents**，給 [Muse](https://muse.ai)（Meta 的個人 AI agent）用的 plug-and-play 工具包：影片製作（Remotion、HyperFrames）、YouTube 切片、codebase 知識圖譜、程式模式、code review、內容工作流，一個 zip 丟進 Muse 就能用。
+**334 個 `5iai_*` skills＋72 個 specialist agents**，給 [Muse](https://muse.ai)（Meta 的個人 AI agent）用的 plug-and-play 工具包：影片製作（Remotion、HyperFrames）、YouTube 切片、codebase 知識圖譜、程式模式、code review、內容工作流，一個 zip 丟進 Muse 就能用。
 
 > **說明**：本內容功勞歸原作者：319 個 skills 與 72 個 agents 來自 ECC 專案。授權為 MIT，詳見 [歸屬與授權](#歸屬與授權)。
 
@@ -26,9 +26,9 @@
 
 | 路徑 | 內容 |
 | --- | --- |
-| `custom-skills/` | 333 個 skill 資料夾，Muse custom-skill 格式（`SKILL.md`＋`skill.yaml`）。14 個設定 `include_in_prompt: true` 常駐（影片製作、Remotion、內容、guard 規則、agent 路由、YouTube 切片、codebase 記憶）；其餘 319 個在目錄中，任務對上描述時自動載入 |
+| `custom-skills/` | 334 個 skill 資料夾，Muse custom-skill 格式（`SKILL.md`＋`skill.yaml`）。14 個設定 `include_in_prompt: true` 常駐（影片製作、Remotion、內容、guard 規則、agent 路由、YouTube 切片、codebase 記憶）；其餘 320 個在目錄中，任務對上描述時自動載入 |
 | `agents-library/` | 72 個 specialist agent 定義（reviewer、architect、researcher、builder），透過 `5iai_agent_router` 以 subagent 人格使用，其中 44 個為 read-only |
-| `DAFTAR-SKILL.md` | 333 個 skills 完整清單（常駐 14＋目錄型 319） |
+| `DAFTAR-SKILL.md` | 334 個 skills 完整清單（常駐 14＋目錄型 320） |
 | `docs/index.html` | 可搜尋的網頁目錄（GitHub Pages 或直接開啟） |
 | `README-untuk-muse.md` | 寫給 Muse agent 看的安裝指示（印尼文） |
 
@@ -44,7 +44,7 @@
 
 ## 分類導覽
 
-333 個 skills 依用途大致分為 10 類（數量為歸類約數，完整清單見 `DAFTAR-SKILL.md`，或開 `docs/index.html` 搜尋）：
+334 個 skills 依用途大致分為 10 類（數量為歸類約數，完整清單見 `DAFTAR-SKILL.md`，或開 `docs/index.html` 搜尋）：
 
 | 分類 | 約數 | 代表工具 |
 | --- | ---: | --- |

@@ -1,4 +1,4 @@
-# 5iai Skills 完整清單 — 共 333 個 custom skills
+# 5iai Skills 完整清單 — 共 334 個 custom skills
 
 > 本清單由 skill.yaml 自動產生。原工具包名稱前綴為 `paradox_`，本 repo 統一改名為 `5iai_`；內容歸屬與授權見 NOTICE.md。
 
@@ -19,7 +19,7 @@
 - `5iai_video_editing` — Video Editing
 - `5iai_yt_viral_clipper` — YT Viral Clipper
 
-## 目錄型（任務對上才載入）— 319
+## 目錄型（任務對上才載入）— 320
 
 - `5iai_accessibility` — Accessibility (WCAG 2.2)
 - `5iai_agent_architecture_audit` — Agent Architecture Audit
@@ -269,6 +269,7 @@
 - `5iai_react_patterns` — React Patterns
 - `5iai_react_performance` — React Performance
 - `5iai_react_testing` — React Testing
+- `5iai_realtime_research_stack` — Realtime Research Stack (Parallel MCP + Grok X Search)
 - `5iai_recipes` — ECC Recipes
 - `5iai_recsys_pipeline_architect` — recsys-pipeline-architect
 - `5iai_recursive_decision_ledger` — Recursive Decision Ledger
