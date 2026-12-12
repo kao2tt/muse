@@ -8,7 +8,7 @@
 
 **333 個 `5iai_*` skills＋72 個 specialist agents**，給 [Muse](https://muse.ai)（Meta 的個人 AI agent）用的 plug-and-play 工具包：影片製作（Remotion、HyperFrames）、YouTube 切片、codebase 知識圖譜、程式模式、code review、內容工作流，一個 zip 丟進 Muse 就能用。
 
-> **改名說明**：本 repo 只是改名和包裝——skill 名稱前綴由原工具包的 `paradox_` 統一改為 `5iai_`。內容功勞歸原作者：319 個 skills 與 72 個 agents 來自 ECC 專案，其餘為 Paradox 工具包作者自製。授權為 MIT，詳見 [歸屬與授權](#歸屬與授權)。
+> **說明**：本內容功勞歸原作者：319 個 skills 與 72 個 agents 來自 ECC 專案。授權為 MIT，詳見 [歸屬與授權](#歸屬與授權)。
 
 ---
 
@@ -90,8 +90,8 @@
 
 ## 歸屬與授權
 
-本 repo 是改名和包裝：skill 名稱前綴由 `paradox_` 統一改為 `5iai_`，內容功勞歸原作者。
+本內容功勞歸原作者。
 
 - 319 個 skills 與全部 72 個 agents 來自 [ECC 專案](https://github.com/affaan-m/ECC)（Everything Claude Code），MIT 授權。
-- 原工具包 [Paradox Skills](https://github.com/retpara645/muse-paradox)（作者 retpara645）將其轉換為 Muse custom-skill 格式，並自製 `5iai_shortform_motion_director`、`5iai_yt_viral_clipper`、`5iai_guard`、`5iai_agent_router` 等 skill。
+- 原工具包作者retpara 將其轉換為 Muse custom-skill 格式，並自製 `5iai_shortform_motion_director`、`5iai_yt_viral_clipper`、`5iai_guard`、`5iai_agent_router` 等 skill。
 - 本 repo 沿用 MIT 授權，保留原始版權與授權聲明，詳見 `NOTICE.md` 與 `LICENSE`。
